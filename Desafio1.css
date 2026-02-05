@@ -1,0 +1,108 @@
+
+*  {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    margin: 44px 0 144px 80px;
+}
+
+
+.d1 {
+    
+       font-weight: 400;
+       font-size: 14px;
+       line-height: 100%;
+       text-align: center;
+       color: #1c214e;
+       cursor: pointer;
+       margin-right: 25px;
+       margin-left: 65px;
+
+}
+
+button {
+    width: 124px;
+    height: 51px;
+    top: 32px;
+    margin-left: 29px;
+    background:#6FBF44 ;
+    border: none;
+    border-radius: 6px;
+    width: 67;
+    height: 24;
+    top: 13px;
+    
+    color: #FFFFFF;
+    cursor: pointer;
+    
+
+}
+
+img {
+    width: 595.17822265625;
+    height: 500.0048828125;
+    top: 246px;
+    margin-left: 121px;
+    display: inline-block;
+}
+
+
+section {
+     display: inline-block;
+     margin-left: 90px;
+     
+     
+}
+
+
+h1 {
+    width: 582px;
+    height: 164px;
+    top:342px;
+    margin-right:801px;
+    font-weight: 700;
+    font-size: 62px;
+    line-height: 82px;
+    letter-spacing: 0.6px;
+    color:#29307e;
+    cursor: pointer;
+    margin-bottom: 30px;
+    
+
+}
+
+p {
+        width: 493px;
+        top: 553px;
+        left: 801px;
+        font-weight: 400;
+        font-size: 18px;
+        color:#4B505A ;
+        cursor: pointer;
+        margin-bottom: 80px;
+        
+        
+}
+
+
+.se {
+    width: 112;
+height: 27;
+top: 707px;
+left: 801px;
+font-weight: 500;
+font-size: 18px;
+line-height: 100%;
+color: #6FBF44;
+cursor: pointer;
+margin-bottom: 30px;
+
+
+
+
+
+}
